@@ -50,4 +50,4 @@ Used to automatically generate a new string whenever the selected options or len
 
 
 ## Author
-Himanshu Kansotia()
+Himanshu Kansotia ([https://github.com/Himanshukans](https://github.com/Himanshukans))
